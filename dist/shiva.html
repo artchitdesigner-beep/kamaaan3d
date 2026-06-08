@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <title>Lord Shiva — The Destroyer Edition | KAMAAAN</title>
+    <meta name="description" content="Mythology rendered at the quality it deserves. Reserve your numbered Lord Shiva Destroyer Edition. Limited to 5,000. Never reissued.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" crossorigin href="/assets/style-CC3UQZeB.css">
+</head>
+<body class="luxury-grain">
+
+    <!-- Fiery Bottom Glow (Forge Theme) -->
+    <div class="fiery-glow"></div>
+
+
+    <!-- Top Navigation Bar -->
+    <nav class="top-nav">
+        <a href="./index.html" class="nav-brand">KAMAAAN</a>
+        <ul class="nav-links">
+            <li><a class="nav-link" href="./index.html">Aureum Sword</a></li>
+            <li><a class="nav-link" href="./krishna.html">Sri Krishna</a></li>
+            <li><a class="nav-link active" href="./shiva.html">Lord Shiva</a></li>
+            <li><a class="nav-link" href="./hanuman.html">Lord Hanuman</a></li>
+        </ul>
+    </nav>
+
+    <!-- Split Content View -->
+    <main class="product-split-grid">
+        
+        <!-- Info Column -->
+        <div class="product-info-col">
+            <div class="form-card visible" style="max-width: 100%;">
+                <div class="badge-pill">N°. 002 / Edition of 5,000</div>
+                <h1 class="display-title">
+                    Lord Shiva
+                    <em>The Destroyer Edition</em>
+                </h1>
+                <p class="panel-desc">
+                    First Figures presents the Supreme Destroyer. A museum-grade 1:12 scale action figure rendering Lord Shiva in detailed cosmic warrior armor.
+                </p>
+
+                <!-- Live Goal Tracker -->
+                <div class="live-tracker-box">
+                    <div class="tracker-row">
+                        <span class="tracker-tag">
+                            <span class="pulse-dot"></span>
+                            Live Tracker
+                        </span>
+                        <span class="tracker-values">
+                            <span id="reserved-count">1,824</span>
+                            <span class="tracker-total">/ 5,000</span>
+                        </span>
+                    </div>
+                    <div class="bar-track">
+                        <div class="bar-fill" id="progress-bar"></div>
+                    </div>
+                    <div class="tracker-footer">
+                        <span id="progress-percent">36.5% to goal</span>
+                        <span id="remaining-count">3,176 remaining</span>
+                    </div>
+                </div>
+
+                <!-- Reservation Form -->
+                <div class="form-container" id="form-container">
+                    <form class="form-grid" id="reservation-form">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                            <div class="form-group">
+                                <label class="label-mono">First Name</label>
+                                <input type="text" class="input-box" id="first-name" required placeholder="First name">
+                            </div>
+                            <div class="form-group">
+                                <label class="label-mono">Last Name</label>
+                                <input type="text" class="input-box" id="last-name" required placeholder="Last name">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="label-mono">City</label>
+                            <input type="text" class="input-box" id="city" required placeholder="e.g. Bengaluru">
+                        </div>
+                        <div class="form-group">
+                            <label class="label-mono">Phone Number</label>
+                            <input type="tel" class="input-box" id="phone" required placeholder="+91 (555) 000-0000">
+                        </div>
+                        <div class="form-group">
+                            <label class="label-mono">Units</label>
+                            <input type="number" class="input-box" id="units" required min="1" max="5" value="1" style="font-family: monospace;">
+                        </div>
+                        <label class="checkbox-row">
+                            <input type="checkbox" class="hidden-checkbox" required>
+                            <span class="checkbox-visual"></span>
+                            <span class="checkbox-label">I agree to be contacted about my reserved Destroyer edition.</span>
+                        </label>
+                        <button type="submit" class="btn-primary" style="width: 100%; margin-top: 10px;">Reserve Edition ›</button>
+                    </form>
+                </div>
+
+                <!-- Success Card -->
+                <div class="success-card" id="success-state">
+                    <div class="success-icon-badge">✓</div>
+                    <div class="success-edition-tag" id="assigned-number">N°. 1,825</div>
+                    <h3>Reservation Confirmed</h3>
+                    <p class="success-text">Thank you. We will text you updates regarding your edition status. You are now placed in the manifest.</p>
+                    <a href="./index.html" class="btn-secondary" style="margin-top: 24px; width: 100%;">Return to Home</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Media Column -->
+        <div class="product-media-col">
+            <div class="media-border-frame">
+                <span class="media-corner top-left"></span>
+                <span class="media-corner top-right"></span>
+                <span class="media-corner bottom-left"></span>
+                <span class="media-corner bottom-right"></span>
+                <img src="/assets/shiva-C2axqy_2.png" alt="Lord Shiva" class="collectible-image">
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="editorial-footer">
+        <span class="footer-logo-text">KAMAAAN</span>
+        <span class="footer-copy-text">© 2026 KAMAAAN. All rights reserved.</span>
+        <div class="footer-links">
+            <a href="./index.html" class="footer-link">Home</a>
+            <a href="https://instagram.com" class="footer-link" target="_blank">Instagram</a>
+        </div>
+    </footer>
+
+    <!-- Form Handler Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const GOAL = 5000;
+            const BASE = 1824;
+            const STORAGE_KEY = 'ff_res_shiva';
+            const PRODUCT_KEY = 'shiva';
+
+            let count = parseInt(localStorage.getItem(STORAGE_KEY)) || BASE;
+
+            const reservedCountEl = document.getElementById('reserved-count');
+            const remainingCountEl = document.getElementById('remaining-count');
+            const progressPercentEl = document.getElementById('progress-percent');
+            const progressBarEl = document.getElementById('progress-bar');
+            
+            const updateTracker = (c) => {
+                count = c;
+                const percent = (count / GOAL) * 100;
+                const remaining = GOAL - count;
+                
+                reservedCountEl.textContent = count.toLocaleString();
+                remainingCountEl.textContent = `${remaining.toLocaleString()} remaining`;
+                progressPercentEl.textContent = `${percent.toFixed(1)}% to goal`;
+                progressBarEl.style.width = `${percent}%`;
+            };
+
+            // Fetch live counts
+            const fetchLiveCount = async () => {
+                try {
+                    const response = await fetch('./api/get_counts.php');
+                    if (response.ok) {
+                        const data = await response.json();
+                        if (data.success && data.counts && data.counts[PRODUCT_KEY]) {
+                            updateTracker(data.counts[PRODUCT_KEY]);
+                            return;
+                        }
+                    }
+                } catch (e) {
+                    console.warn('Live API connection failed, using local storage.');
+                }
+                updateTracker(count);
+            };
+
+            fetchLiveCount();
+
+            const form = document.getElementById('reservation-form');
+            const formContainer = document.getElementById('form-container');
+            const successState = document.getElementById('success-state');
+            const assignedNumberEl = document.getElementById('assigned-number');
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const units = parseInt(document.getElementById('units').value || 1);
+                const firstName = document.getElementById('first-name').value;
+                const lastName = document.getElementById('last-name').value;
+                const city = document.getElementById('city').value;
+                const phone = document.getElementById('phone').value;
+
+                let finalCount = count + units;
+
+                try {
+                    const response = await fetch('./api/reserve.php', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            first_name: firstName,
+                            last_name: lastName,
+                            city: city,
+                            phone: phone,
+                            units: units,
+                            product_key: PRODUCT_KEY
+                        })
+                    });
+                    if (response.ok) {
+                        const data = await response.json();
+                        if (data.success && data.counts && data.counts[PRODUCT_KEY]) {
+                            finalCount = data.counts[PRODUCT_KEY];
+                        }
+                    }
+                } catch (err) {
+                    console.warn('API error, falling back to local simulation:', err);
+                    localStorage.setItem(STORAGE_KEY, finalCount);
+                }
+                
+                updateTracker(finalCount);
+                assignedNumberEl.textContent = `N°. ${finalCount.toLocaleString()}`;
+
+                formContainer.style.display = 'none';
+                successState.style.display = 'flex';
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>

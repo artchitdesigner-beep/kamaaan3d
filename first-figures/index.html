@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <title>First Figures — Sri Krishna, Mahabharata Edition</title>
+    <meta name="description" content="Mythology rendered at the quality it deserves. Reserve your numbered Sri Krishna Mahabharata Edition. Limited to 5,000. Never reissued.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="luxury-grain">
+        <div class="main-container">
+            
+            <!-- Mobile Image Header (Visible only on mobile, hidden on desktop) -->
+            <div class="image-side md-hidden">
+                <div class="image-frame">
+                    <span class="frame-corner top-left"></span>
+                    <span class="frame-corner top-right"></span>
+                    <span class="frame-corner bottom-left"></span>
+                    <span class="frame-corner bottom-right"></span>
+                    <img src="./krishna.png" alt="Sri Krishna — The Mahabharata Edition" class="figure-image">
+                    <span class="image-badge">Sri Krishna — 1:6 Scale</span>
+                </div>
+            </div>
+
+            <!-- Content Side (Scrollable) -->
+            <div class="content-side" id="content-area">
+                
+                <!-- Brand Header -->
+                <header class="header-logo">
+                    <div class="logo-circle">FF</div>
+                    <span class="logo-text">First Figures</span>
+                </header>
+
+                <!-- Initial State: Form and Copy -->
+                <div id="initial-state">
+                    <div class="badge-mono">N°. 001 / Edition of 5,000</div>
+                    <h1 class="didot-title">
+                        Sri Krishna
+                        <em>The Mahabharata Edition</em>
+                    </h1>
+
+                    <div class="quote-container">
+                        <span class="quote-mark">“</span>
+                        <p class="quote-text">Before the stories were written, the figures already existed. We render them now at the quality they were always owed.</p>
+                    </div>
+
+                    <p class="project-desc">
+                        First Figures is a collector-grade action figure of Sri Krishna from the Mahabharata – rendered with museum-level detail at 1:6 scale. Limit of 5,000 units. Never to be reissued.
+                    </p>
+
+                    <!-- Specifications List -->
+                    <dl class="details-grid">
+                        <dt class="detail-label">Scale</dt>
+                        <dd class="detail-value">1:6 Collectible</dd>
+                        
+                        <dt class="detail-label">Height</dt>
+                        <dd class="detail-value">18.2 inches</dd>
+                        
+                        <dt class="detail-label">Edition Size</dt>
+                        <dd class="detail-value">5,000 Numbered Units</dd>
+                    </dl>
+
+                    <!-- Live Goal Tracker -->
+                    <div class="goal-tracker">
+                        <div class="tracker-header">
+                            <div class="tracker-title">
+                                <span class="live-pulse"></span>
+                                Live · Goal Tracker
+                            </div>
+                            <div class="tracker-numbers">
+                                <span class="reserved-count" id="reserved-count">2,347</span>
+                                <span class="total-capacity">/ 5,000</span>
+                            </div>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" id="progress-bar"></div>
+                        </div>
+                        <div class="progress-status">
+                            <span id="progress-percent">46.9% to goal</span>
+                            <span id="remaining-count">2,653 remaining</span>
+                        </div>
+                    </div>
+
+                    <!-- Reservation Form -->
+                    <div class="reservation-form-container">
+                        <h3 class="form-header">Reserve Your Edition</h3>
+                        <form id="reservation-form" class="form-grid">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="input-label" for="first-name">First Name</label>
+                                    <input type="text" id="first-name" placeholder="First name" class="input-field" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="input-label" for="last-name">Last Name</label>
+                                    <input type="text" id="last-name" placeholder="Last name" class="input-field" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="input-label" for="city">City</label>
+                                <input type="text" id="city" placeholder="e.g. New Delhi" class="input-field" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="input-label" for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="+1 (555) 000-0000" class="input-field" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="input-label" for="units">Quantity</label>
+                                <input type="number" id="units" placeholder="1" min="1" max="5" value="1" class="input-field" required style="font-family: monospace;">
+                            </div>
+                            
+                            <!-- Custom Styled Checkbox -->
+                            <label class="consent-wrapper" for="consent">
+                                <input type="checkbox" id="consent" class="consent-checkbox" required>
+                                <span class="checkbox-custom"></span>
+                                <span class="consent-text">I agree to be contacted about my reserved Mahabharata edition.</span>
+                            </label>
+
+                            <button type="submit" class="btn-submit">Reserve Edition ›</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Success State (Initially Hidden) -->
+                <div class="success-screen" id="success-state">
+                    <div class="success-icon-circle">✓</div>
+                    <div class="success-number" id="assigned-number">N°. 2,348</div>
+                    <h2 class="success-title">Reservation Confirmed</h2>
+                    <p class="success-msg">
+                        Thank you. Your spot is reserved. We will text you updates regarding your edition status. You will be among the first notified when forging finishes.
+                    </p>
+                </div>
+
+                <!-- Footer Section -->
+                <footer class="footer-section">
+                    <div class="footer-copy">© 2026 First Figures.</div>
+                    <div class="social-links">
+                        <a href="https://firstfigures.com" class="social-link" target="_blank">firstfigures.com</a>
+                        <a href="https://instagram.com" class="social-link" target="_blank">@firstfigures</a>
+                    </div>
+                </footer>
+
+            </div>
+
+            <!-- Desktop Sticky Image Side (Visible only on desktop, hidden on mobile) -->
+            <div class="image-side md-visible">
+                <div class="image-frame">
+                    <span class="frame-corner top-left"></span>
+                    <span class="frame-corner top-right"></span>
+                    <span class="frame-corner bottom-left"></span>
+                    <span class="frame-corner bottom-right"></span>
+                    <img src="./krishna.png" alt="Sri Krishna — The Mahabharata Edition" class="figure-image">
+                    <span class="image-badge">Sri Krishna — The Mahabharata Edition</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Script Handling Goal Tracker and Form Transitions -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const GOAL = 5000;
+            const BASE_COUNT = 2347;
+
+            // Retrieve count from local storage or set initial base
+            let currentReservations = parseInt(localStorage.getItem('ff_reservations')) || BASE_COUNT;
+            
+            const reservedCountEl = document.getElementById('reserved-count');
+            const remainingCountEl = document.getElementById('remaining-count');
+            const progressPercentEl = document.getElementById('progress-percent');
+            const progressBarEl = document.getElementById('progress-bar');
+            
+            // Function to update visual goal tracker
+            const updateTracker = () => {
+                const percent = (currentReservations / GOAL) * 100;
+                const remaining = GOAL - currentReservations;
+                
+                reservedCountEl.textContent = currentReservations.toLocaleString();
+                remainingCountEl.textContent = `${remaining.toLocaleString()} remaining`;
+                progressPercentEl.textContent = `${percent.toFixed(1)}% to goal`;
+                progressBarEl.style.width = `${percent}%`;
+            };
+
+            // Initial tracker render
+            updateTracker();
+
+            // Form Submit Logic
+            const form = document.getElementById('reservation-form');
+            const initialState = document.getElementById('initial-state');
+            const successState = document.getElementById('success-state');
+            const assignedNumberEl = document.getElementById('assigned-number');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                // Increment and save reservations count
+                currentReservations += parseInt(document.getElementById('units').value || 1);
+                localStorage.setItem('ff_reservations', currentReservations);
+
+                // Update goal tracker visualization
+                updateTracker();
+
+                // Display assigned edition number in Didot styling
+                assignedNumberEl.textContent = `N°. ${currentReservations.toLocaleString()}`;
+
+                // Smoothly scroll container to top of content side (desktop support)
+                const contentSide = document.getElementById('content-area');
+                contentSide.scrollTo({ top: 0, behavior: 'smooth' });
+
+                // Transition layout
+                initialState.style.display = 'none';
+                successState.style.display = 'flex';
+            });
+        });
+    </script>
+</body>
+</html>

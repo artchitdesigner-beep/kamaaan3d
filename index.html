@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAMAAAN | Editorial Armaments & Figures</title>
+    <meta name="description" content="Mythology and armaments rendered at the quality they deserve. Discover the Aureum 3D sword and reserve limited edition collectibles.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="luxury-grain">
+
+    <!-- Fiery Bottom Glow (Forge Theme) -->
+    <div class="fiery-glow"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-container">
+            <h1 class="loader-brand">K A M A A A N</h1>
+            <div class="loader-bar-bg">
+                <div class="loader-bar-fill" id="loader-progress"></div>
+            </div>
+            <div class="loader-text">Forging experience... <span id="loader-percentage">0%</span></div>
+        </div>
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <nav class="top-nav">
+        <a href="#" class="nav-brand">KAMAAAN</a>
+        <ul class="nav-links">
+            <li><a class="nav-link active" href="#">Aureum Sword</a></li>
+            <li><a class="nav-link" href="./krishna.html">Sri Krishna</a></li>
+            <li><a class="nav-link" href="./shiva.html">Lord Shiva</a></li>
+            <li><a class="nav-link" href="./hanuman.html">Lord Hanuman</a></li>
+        </ul>
+    </nav>
+
+    <!-- Fixed 3D Canvas Background -->
+    <div id="canvas-container">
+        <canvas id="webgl-canvas"></canvas>
+    </div>
+
+    <!-- Scroll Content -->
+    <main id="scroll-container">
+
+        <!-- SECTION 1: HERO -->
+        <section id="hero" class="scroll-section">
+            <div class="detail-panel left-panel visible" style="max-width: 480px;">
+                <div class="badge-pill">Legendary Armament</div>
+                <h1 class="display-title" style="font-size: clamp(3rem, 7vw, 4.5rem);">KAMAAAN</h1>
+                <p class="panel-desc">At KAMAAAN, we design museum-grade, collector-quality 3D figures of legends. We open numbered reservations to gauge interest in each sculpture. As soon as a figure's interest goal is satisfied, we begin precision manufacturing and deliver it straight to your collection.</p>
+                <div style="display: flex; gap: 12px; justify-content: flex-start;">
+                    <button class="btn-primary" onclick="document.querySelector('#figures-showcase').scrollIntoView({behavior: 'smooth'})">Explore Figures</button>
+                    <button class="btn-secondary" onclick="document.querySelector('#customizer').scrollIntoView({behavior: 'smooth'})">Forge Sword</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: THE BLADE -->
+        <section id="detail-blade" class="scroll-section">
+            <div class="detail-panel">
+                <div class="badge-pill">Metallurgy</div>
+                <h2 class="panel-title">The Celestial Blade</h2>
+                <p class="panel-desc">
+                    Forged with ultra-refined Aureum alloy and tempered in thermal plasma cores. 
+                    The blade maintains a molecularly perfect mono-atomic edge that never dulls.
+                </p>
+                <div class="specs-block">
+                    <div class="spec-cell">
+                        <span class="spec-cell-label">Hardness</span>
+                        <span class="spec-cell-val">68 HRC</span>
+                    </div>
+                    <div class="spec-cell">
+                        <span class="spec-cell-label">Length</span>
+                        <span class="spec-cell-val">98 cm</span>
+                    </div>
+                    <div class="spec-cell">
+                        <span class="spec-cell-label">Resonance</span>
+                        <span class="spec-cell-val">432 Hz</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: THE HILT -->
+        <section id="detail-hilt" class="scroll-section">
+            <div class="detail-panel" style="margin-left: auto;">
+                <div class="badge-pill">Craftsmanship</div>
+                <h2 class="panel-title">Royal Crossguard</h2>
+                <p class="panel-desc">
+                    The crossguard features mirror-polished detailing, inset with a resonant focusing core. 
+                    The ergonomic grip is hand-wrapped in reinforced micro-weave leather.
+                </p>
+                <div class="specs-block">
+                    <div class="spec-cell">
+                        <span class="spec-cell-label">Core</span>
+                        <span class="spec-cell-val">Vibration</span>
+                    </div>
+                    <div class="spec-cell">
+                        <span class="spec-cell-label">Wrap</span>
+                        <span class="spec-cell-val">Leather</span>
+                    </div>
+                    <div class="spec-cell">
+                        <span class="spec-cell-label">Pommel</span>
+                        <span class="spec-cell-val">Balanced</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: INTERACTIVE SWORD CUSTOMIZER -->
+        <section id="customizer" class="scroll-section">
+            <div class="floating-hint">
+                <span style="color: var(--primary);">✦</span>
+                <span>Click & Drag to Inspect in 3D</span>
+            </div>
+
+            <div class="customizer-panel">
+                <div class="badge-pill">Forge Workshop</div>
+                <h2 class="panel-title">Configure Sword</h2>
+                <p class="panel-desc">Choose custom finishes to configure your legendary weapon.</p>
+
+                <!-- Blade Alloy Option -->
+                <div style="margin-bottom: var(--space-md);">
+                    <span class="label-mono">Blade Alloy</span>
+                    <div class="options-grid" id="blade-options">
+                        <button class="color-option-btn active" data-type="blade" data-value="gold">
+                            <span class="color-dot" style="background: linear-gradient(135deg, #d4af37, #f3e5ab);"></span>
+                            Aureum
+                        </button>
+                        <button class="color-option-btn" data-type="blade" data-value="damascus">
+                            <span class="color-dot" style="background: linear-gradient(135deg, #3a3a3a, #8e8e8e);"></span>
+                            Damascus
+                        </button>
+                        <button class="color-option-btn" data-type="blade" data-value="obsidian">
+                            <span class="color-dot" style="background: linear-gradient(135deg, #0f0c20, #0052d4);"></span>
+                            Obsidian
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Grip Wrap Color Option -->
+                <div style="margin-bottom: var(--space-md);">
+                    <span class="label-mono">Grip Wrap</span>
+                    <div class="options-grid" id="grip-options">
+                        <button class="color-option-btn active" data-type="grip" data-value="gold">
+                            <span class="color-dot" style="background: #be9012;"></span>
+                            Gold wrap
+                        </button>
+                        <button class="color-option-btn" data-type="grip" data-value="crimson">
+                            <span class="color-dot" style="background: #800808;"></span>
+                            Crimson
+                        </button>
+                        <button class="color-option-btn" data-type="grip" data-value="midnight">
+                            <span class="color-dot" style="background: #111115;"></span>
+                            Midnight
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Gemstone Option -->
+                <div>
+                    <span class="label-mono">Focus Core Gem</span>
+                    <div class="options-grid" id="gem-options">
+                        <button class="color-option-btn active" data-type="gem" data-value="ruby">
+                            <span class="color-dot" style="background: #e52d27;"></span>
+                            Ruby
+                        </button>
+                        <button class="color-option-btn" data-type="gem" data-value="sapphire">
+                            <span class="color-dot" style="background: #1a73e8;"></span>
+                            Sapphire
+                        </button>
+                        <button class="color-option-btn" data-type="gem" data-value="emerald">
+                            <span class="color-dot" style="background: #2ecc71;"></span>
+                            Emerald
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: FIGURES SHOWCASE COLLECTION -->
+        <section id="figures-showcase" class="scroll-section">
+            <div class="form-card visible" style="max-width: 100%; width: 100%;">
+                <div class="badge-pill">Figures Collection</div>
+                <h1 class="display-title">The Legends Collection</h1>
+                <p class="panel-desc" style="max-width: 600px;">
+                    Reserve highly detailed, limited edition figures. Forged in ancient epics, rendered for modern collectors.
+                </p>
+
+                <!-- Teaser Cards Grid -->
+                <div class="teaser-grid">
+                    <!-- Card 1: Sri Krishna -->
+                    <a href="./krishna.html" class="teaser-card">
+                        <span class="teaser-num">N°. 001</span>
+                        <div class="teaser-image-wrap">
+                            <img src="./first-figures/krishna.png" alt="Sri Krishna" class="teaser-img">
+                        </div>
+                        <div>
+                            <h2 class="teaser-name">Sri Krishna</h2>
+                            <span class="teaser-edition">The Mahabharata Edition · 1:6 Scale</span>
+                        </div>
+                        <span class="teaser-arrow">Explore Edition ›</span>
+                    </a>
+
+                    <!-- Card 2: Lord Shiva -->
+                    <a href="./shiva.html" class="teaser-card">
+                        <span class="teaser-num">N°. 002</span>
+                        <div class="teaser-image-wrap">
+                            <img src="./first-figures/shiva.png" alt="Lord Shiva" class="teaser-img">
+                        </div>
+                        <div>
+                            <h2 class="teaser-name">Lord Shiva</h2>
+                            <span class="teaser-edition">The Destroyer Edition · 1:12 Scale</span>
+                        </div>
+                        <span class="teaser-arrow">Explore Edition ›</span>
+                    </a>
+
+                    <!-- Card 3: Lord Hanuman -->
+                    <a href="./hanuman.html" class="teaser-card">
+                        <span class="teaser-num">N°. 003</span>
+                        <div class="teaser-image-wrap">
+                            <img src="./first-figures/hanuman.png" alt="Lord Hanuman" class="teaser-img">
+                        </div>
+                        <div>
+                            <h2 class="teaser-name">Lord Hanuman</h2>
+                            <span class="teaser-edition">The Devotion Edition · 1:12 Scale</span>
+                        </div>
+                        <span class="teaser-arrow">Explore Edition ›</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Editorial Footer -->
+        <footer class="editorial-footer">
+            <span class="footer-logo-text">KAMAAAN</span>
+            <span class="footer-copy-text">© 2026 KAMAAAN. All rights reserved.</span>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Terms</a>
+                <a href="#" class="footer-link">Privacy</a>
+                <a href="https://instagram.com" class="footer-link" target="_blank">Instagram</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
