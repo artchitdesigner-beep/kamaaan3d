@@ -320,7 +320,7 @@ loadingManager.onLoad = () => {
 
 const loader = new GLTFLoader(loadingManager);
 loader.load(
-    './金色长剑3d模型_Clone1.glb',
+    './aureum_sword.glb',
     (gltf) => {
         swordModel = gltf.scene;
 
